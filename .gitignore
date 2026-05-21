@@ -1,0 +1,18 @@
+# Build outputs
+**/obj/
+**/bin/
+*.o
+*.d
+*.exe
+*.dll
+*.so
+*.dylib
+
+# ImGui / app state
+**/imgui*.ini
+**/data/imgui*.ini
+
+# IDE
+.vs/
+.vscode/
+*.user
